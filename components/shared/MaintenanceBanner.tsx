@@ -1,3 +1,4 @@
+import config from '../../config/environment';
 import React, { useState, useEffect } from 'react';
 import {
   View,
@@ -44,7 +45,7 @@ export default function MaintenanceBanner({ variant = 'full' }: MaintenanceBanne
   };
 
   const handleContactPress = () => {
-    Linking.openURL('mailto:shimizutechnology@gmail.com?subject=Guahan Grocer Inquiry');
+    Linking.openURL(`mailto:${config.MAINTENANCE_MESSAGE.contactEmail}?subject=Guahan Grocer Inquiry`);
   };
 
   const handleWebsitePress = () => {
@@ -122,7 +123,7 @@ export default function MaintenanceBanner({ variant = 'full' }: MaintenanceBanne
         </TouchableOpacity>
       </View>
 
-      <Text style={styles.email}>shimizutechnology@gmail.com</Text>
+      <Text style={styles.email}>{config.MAINTENANCE_MESSAGE.contactEmail}</Text>
     </View>
   );
 }

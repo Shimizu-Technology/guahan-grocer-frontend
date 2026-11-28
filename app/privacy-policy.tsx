@@ -89,7 +89,7 @@ export default function PrivacyPolicyScreen() {
           If you have questions about this Privacy Policy, please contact us at:
         </Text>
         <Text style={styles.paragraph}>
-          Email: shimizutechnology@gmail.com{'\n'}
+          Email: support@shimizu-technology.com{'\n'}
           Phone: (671) 483-0218
         </Text>
         
