@@ -51,7 +51,7 @@ export const config = {
     title: '🏝️ Taking a Short Break',
     message: "We're temporarily pausing development to focus on other projects. You can still browse our catalog in demo mode!",
     expectedReturn: 'Mid-Late 2026',
-    contactEmail: 'shimizutechnology@gmail.com',
+    contactEmail: 'hello@shimizu-technology.com',
     websiteUrl: 'https://shimizu-technology.com',
   },
   
